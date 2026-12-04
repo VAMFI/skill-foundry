@@ -47,6 +47,30 @@
       "sha256": "f7a76c0841d758f8ff2825535c2714cc972ab6eea3491136907603d6b1a29dd9"
     },
     {
+      "name": "agent-mcp-security-audit",
+      "description": "Run a read-only security audit of Model Context Protocol (MCP) server configurations (`mcpServers`), OAuth 2.1 / RFC 8707 transport posture, plaintext env secrets, unpinned `npx -y`/`uvx` runners, SHA-256 tool-manifest pinning, and agent `SKILL.md`/`AGENTS.md` prompt-injection or hidden Unicode risks. Use when onboarding, reviewing, or hardening MCP servers, agent workspaces, or third-party skills. Do not use for live exploitation or general backend SAST.",
+      "version": "1.0.0",
+      "author": "VAMFI",
+      "license": "MIT",
+      "tags": [
+        "security",
+        "mcp",
+        "agents",
+        "oauth2",
+        "rfc8707",
+        "supply-chain",
+        "prompt-injection",
+        "unicode",
+        "audit"
+      ],
+      "path": "skills/agent-mcp-security-audit",
+      "lines": 105,
+      "has_references": true,
+      "has_sources": true,
+      "has_scripts": false,
+      "sha256": "4f40b6d9945fb5c46b36c5abaeb4426dbed827a3b4c4d1a961f3f3a8bc4f0046"
+    },
+    {
       "name": "android-native-compose-m3",
       "description": "Build, test, and verify production-grade 100% native Android Kotlin + Jetpack Compose Material 3 apps (AGP 9, OpenJDK 17, exact alarms, sensors, Glance widgets, Health Connect, on-device Gemini Nano Prompt API, PKCE Custom Tabs, and Pixel adb/android CLI QA). Use when creating or auditing native Android Kotlin/Compose apps or platform integrations. Do not use for Flutter, React Native, KMP iOS targets, or Wear OS Watch Faces.",
       "version": "1.0.0",
@@ -70,6 +94,56 @@
       "has_sources": true,
       "has_scripts": false,
       "sha256": "8a100ecdcd133f73b0f3c7a636b0f1204a5a5c48adf08d74fb6e80a574960fe6"
+    },
+    {
+      "name": "backend-sast-secrets-audit",
+      "description": "Run a read-only backend SAST and secret-leak hygiene audit using Opengrep (LGPL-2.1 engine with open rules) and Gitleaks (`--redact`, SARIF output) paired with targeted OWASP API Top 10 / ASVS manual-assist review. Use when auditing backend services or APIs for hardcoded secrets, injection, SSRF, path traversal, unsafe deserialization, weak crypto, or BOLA/IDOR risks before release or remediation. Do not use for host/OS hardening or live exploitation.",
+      "version": "1.0.0",
+      "author": "VAMFI",
+      "license": "MIT",
+      "tags": [
+        "security",
+        "sast",
+        "secrets",
+        "opengrep",
+        "gitleaks",
+        "sarif",
+        "owasp",
+        "api",
+        "backend",
+        "audit"
+      ],
+      "path": "skills/backend-sast-secrets-audit",
+      "lines": 109,
+      "has_references": true,
+      "has_sources": true,
+      "has_scripts": false,
+      "sha256": "ae90f4099aa27b24db4b4a9fea61412ff888d3a232c315b384edded53d0ad0a8"
+    },
+    {
+      "name": "backend-vuln-sbom-scan",
+      "description": "Run read-only supply-chain, OS/app dependency, container image, and IaC misconfiguration audits using Trivy, Syft, Grype, Vuls, and Checkov with CycloneDX SBOMs and SARIF 2.1.0 outputs. Use when auditing repos, container images, Linux hosts, or IaC for CVEs and misconfigurations, triaging fixed vs unfixed findings, or verifying dependency upgrades. Do not use for live exploitation, unapproved package mutations, or application SAST/DAST.",
+      "version": "1.0.0",
+      "author": "VAMFI",
+      "license": "MIT",
+      "tags": [
+        "security",
+        "sbom",
+        "trivy",
+        "syft",
+        "grype",
+        "vuls",
+        "checkov",
+        "sarif",
+        "cyclonedx",
+        "supply-chain"
+      ],
+      "path": "skills/backend-vuln-sbom-scan",
+      "lines": 106,
+      "has_references": true,
+      "has_sources": true,
+      "has_scripts": false,
+      "sha256": "a17cccc211ec3af8a73170d4ceb9437422c01c22da5530eb09548a63597bc165"
     },
     {
       "name": "brand-app-icon-design",
@@ -113,6 +187,31 @@
       "has_sources": true,
       "has_scripts": true,
       "sha256": "a968ad8f0e07b09318003eefb5e5637b087268db4b3313dfca83a3756bb63ac6"
+    },
+    {
+      "name": "cloud-k8s-ocsf-posture",
+      "description": "Run read-only multi-cloud (AWS, GCP, Azure) and Kubernetes security posture audits using Prowler (`--output-formats json-ocsf`), Kubescape (`--format sarif`), and scoped OpenVEX v0.2.0 or CycloneDX VEX (`not_affected` triage) feeding into `kavach` correlation and Policy-as-Code gates. Use when auditing cloud accounts, Kubernetes clusters, or IaC/Helm manifests for IAM, exposure, and RBAC drift before remediation. Do not use for live exploitation or unapproved cloud/cluster mutations.",
+      "version": "1.0.0",
+      "author": "VAMFI",
+      "license": "MIT",
+      "tags": [
+        "security",
+        "cloud",
+        "kubernetes",
+        "prowler",
+        "kubescape",
+        "ocsf",
+        "sarif",
+        "openvex",
+        "cyclonedx",
+        "posture"
+      ],
+      "path": "skills/cloud-k8s-ocsf-posture",
+      "lines": 105,
+      "has_references": true,
+      "has_sources": true,
+      "has_scripts": false,
+      "sha256": "2b524b1c7ce528d278ac7864c00d605d48b7ae3d0c195bd4ca3fe1051b05360a"
     },
     {
       "name": "community-skill-quality-assurance",
@@ -337,6 +436,55 @@
       "has_sources": true,
       "has_scripts": false,
       "sha256": "a476120e4012ac38bf89172d36233be310bbfee16174ff1756494e5db0c6c269"
+    },
+    {
+      "name": "linux-runtime-defense-audit",
+      "description": "Run a read-only runtime defense posture audit and observe-first rollout verification on Linux servers covering CrowdSec, Falco, Wazuh agent, AIDE, and Linux auditd. Use when auditing continuous detection/response coverage, verifying eBPF/kernel telemetry boundaries, checking anti-lockout allowlists, or tuning file integrity and audit disk safeguards. Do not use for static host hardening/SSH/firewall baseline audits (linux-server-security-audit) or unapproved live blocking rollouts.",
+      "version": "1.0.0",
+      "author": "VAMFI",
+      "license": "MIT",
+      "tags": [
+        "linux",
+        "runtime-defense",
+        "crowdsec",
+        "falco",
+        "wazuh",
+        "aide",
+        "auditd",
+        "ebpf",
+        "hids"
+      ],
+      "path": "skills/linux-runtime-defense-audit",
+      "lines": 115,
+      "has_references": true,
+      "has_sources": true,
+      "has_scripts": false,
+      "sha256": "809a1a75d81bcd04813837df415000aead2e9acac77084c1b783d2964032e69b"
+    },
+    {
+      "name": "linux-server-security-audit",
+      "description": "Run a read-only-first security audit and lockout-safe hardening verification on Linux servers (Debian, Ubuntu, RHEL) with a conditional Proxmox VE host module when `pveversion` is present. Use when auditing host security posture, verifying SSH, firewall, kernel sysctl, secrets hygiene, or Proxmox VE exposure before applying hardening changes. Do not use for application-layer code review, penetration testing/exploitation, or unapproved live mutations.",
+      "version": "1.0.0",
+      "author": "VAMFI",
+      "license": "MIT",
+      "tags": [
+        "linux",
+        "security",
+        "audit",
+        "hardening",
+        "openssh",
+        "sysctl",
+        "nftables",
+        "proxmox",
+        "debian",
+        "rhel"
+      ],
+      "path": "skills/linux-server-security-audit",
+      "lines": 123,
+      "has_references": true,
+      "has_sources": true,
+      "has_scripts": false,
+      "sha256": "ef1626e1f85c3ddbb90e48587f0d7ba95a215ede6e9a18a4b5806240f31058e9"
     },
     {
       "name": "mobile-ocr-video-recipe-capture",
@@ -599,6 +747,31 @@
       "sha256": "eb9ec7348a470970fc9f96c4c0fae54f2b8d32e152dc745d4832613fc09ff011"
     },
     {
+      "name": "policy-as-code-sarif-gates",
+      "description": "Design and enforce deterministic Policy-as-Code security gates using OASIS SARIF 2.1.0 normalization (`partialFingerprints`), Open Policy Agent (`opa`) exposure-aware budgets, time-bounded risk waivers with mandatory expiry enforcement, baseline drift diffing (`--fail-on`), and CI/CD plus agentic remediation verification loops (`SARIF -> Policy Gate -> Human-Approved Drop-In Patch -> Re-Verify`). Use when building or auditing automated security release gates, multi-scanner SARIF deduplication, or SLA-driven waiver workflows. Do not use for running raw SAST/SBOM scanners or manual penetration testing.",
+      "version": "1.0.0",
+      "author": "VAMFI",
+      "license": "MIT",
+      "tags": [
+        "security",
+        "policy-as-code",
+        "sarif",
+        "opa",
+        "rego",
+        "cicd",
+        "defectdojo",
+        "waivers",
+        "governance",
+        "gates"
+      ],
+      "path": "skills/policy-as-code-sarif-gates",
+      "lines": 108,
+      "has_references": true,
+      "has_sources": true,
+      "has_scripts": false,
+      "sha256": "d016358e6f723910fd9edddc1a32745851805d98409821894ae342f75a35f1cc"
+    },
+    {
       "name": "postiz-selfhost-ops",
       "description": "Deploys and operates self-hosted Postiz v2.12+ (Docker Compose with Temporal, PostgreSQL, and Redis behind Cloudflare Tunnel), configures Meta Developer Apps and Instagram Professional OAuth, and drives Postiz via Public API v1 and MCP with human-approval draft gates. Use when standing up Postiz, wiring Instagram Business/Creator publishing, or automating social drafts safely. Do not use for Postiz Cloud billing or non-Postiz schedulers.",
       "version": "1.0.0",
@@ -818,6 +991,29 @@
       "has_sources": true,
       "has_scripts": false,
       "sha256": "969d86f528a6f6847dc516deeade6255419790811a06546872248833349d6cb4"
+    },
+    {
+      "name": "tls-http-surface-audit",
+      "description": "Perform a strictly passive, non-exploitative audit of TLS posture, certificates, HTTP security headers, cookie/CORS settings, and socket-to-edge reverse-proxy exposure on authorized targets. Use when verifying public HTTPS endpoints, proxy headers, or host-to-edge exposure diffs before or after hardening. Do not use for active exploitation, fuzzing, brute-forcing, or unauthorized target scanning.",
+      "version": "1.0.0",
+      "author": "VAMFI",
+      "license": "MIT",
+      "tags": [
+        "tls",
+        "https",
+        "security-headers",
+        "cors",
+        "cookies",
+        "reverse-proxy",
+        "audit",
+        "owasp"
+      ],
+      "path": "skills/tls-http-surface-audit",
+      "lines": 105,
+      "has_references": true,
+      "has_sources": true,
+      "has_scripts": false,
+      "sha256": "46d8320b60edb499a2f8a6c3b38046064fdd4aa00e824769fc68c728d51a0dc7"
     },
     {
       "name": "ux-copy-audit",
