@@ -93,26 +93,27 @@
     },
     {
       "name": "brand-namer",
-      "description": "Guides professional brand, product, company, and domain naming research using INTA mark-strength classification, Nice trademark classes, systematic candidate generation, ICANN RDAP/WHOIS domain verification, USPTO/WIPO trademark screening, multilingual safety checks, and weighted scoring. Use when naming a company, product, feature, or rebrand. Do not use for formal legal trademark filings, marketing taglines, or product positioning (use gtm-positioning-brief).",
-      "version": "2.0.0",
-      "author": "VAMFI",
+      "description": "Guides professional brand, app, product, company, and domain naming research using INTA mark-strength classification, Nice trademark classes, cliche-filtered candidate generation, two-mode ICANN RDAP/WHOIS domain verification, Apple App Store and package ecosystem screening, two-tier USPTO/WIPO/CIPO trademark checks, multilingual safety, reliable social handle verification, weighted scoring, and structured finalist reports. Use when naming a company, app, product, feature, or rebrand. Do not use for formal legal trademark filings, marketing taglines, or product positioning (use gtm-positioning-brief).",
+      "version": "2.2.0",
+      "author": "RGCsAGupta",
       "license": "MIT",
       "tags": [
         "branding",
         "naming",
+        "app-naming",
         "domains",
         "rdap",
         "whois",
         "trademarks",
-        "marketing",
+        "app-store",
         "strategy"
       ],
       "path": "skills/brand-namer",
-      "lines": 60,
+      "lines": 89,
       "has_references": true,
       "has_sources": true,
       "has_scripts": true,
-      "sha256": "a968ad8f0e07b09318003eefb5e5637b087268db4b3313dfca83a3756bb63ac6"
+      "sha256": "f5f899cbbb70f41090af5c22f4c41792d5da7b33b8d5e5cbd570cded8efe293a"
     },
     {
       "name": "community-skill-quality-assurance",
